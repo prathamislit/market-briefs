@@ -1,0 +1,15 @@
+{
+  "run_id": "49070580061",
+  "attempt": "1",
+  "recorded_at": "2026-12-13T05:14:19.440863+00:00",
+  "event": "schedule",
+  "schedule": "15 8 * * *",
+  "commit": "21d67f385dd016a63a8e9c8e87e1345dd06d856e",
+  "steps": {
+    "tests": "failure",
+    "replay": "skipped",
+    "generate": "skipped",
+    "daily": "skipped"
+  },
+  "edition_collection_failed": ""
+}
