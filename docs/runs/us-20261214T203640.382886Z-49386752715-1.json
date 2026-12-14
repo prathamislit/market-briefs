@@ -1,0 +1,2319 @@
+{
+  "edition": "us",
+  "market": "United States",
+  "date": "2026-12-14",
+  "publication_timestamp": "2026-12-14T20:36:40.382886+00:00",
+  "retrieval_timestamp": "2026-12-14T20:36:40.382886+00:00",
+  "timezone": "America/New_York",
+  "calendar": {
+    "status": "trading_day",
+    "source": "NYSE (pandas-market-calendars XNYS)",
+    "diagnostic": "Verified against XNYS session calendar"
+  },
+  "synthetic_fixture": false,
+  "unique_item_count": 104,
+  "freshness": "retrieved",
+  "sections": {
+    "overview": [
+      {
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+        "published": "Thu, 10 Dec 2026 16:45:00 GMT",
+        "publication_timestamp": "2026-12-10T16:45:00+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 16:45:00 GMT",
+        "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "access": "extractive_excerpt",
+        "source": "fed",
+        "source_name": "Federal Reserve",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        ],
+        "supporting_sources": [
+          "Federal Reserve"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "publication_timestamp": "2026-12-09T19:00:00+00:00",
+        "publication_timestamp_raw": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "access": "extractive_excerpt",
+        "source": "fed",
+        "source_name": "Federal Reserve",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        ],
+        "supporting_sources": [
+          "Federal Reserve"
+        ]
+      },
+      {
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/bls/",
+        "published": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "publication_timestamp": "2026-12-11T15:01:02+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U.S. Export Price Index: +1.1% in Oct 2026 News Release Historical Data p - preliminary",
+        "access": "extractive_excerpt",
+        "source": "bls",
+        "source_name": "Bureau of Labor Statistics",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bls.gov/bls/"
+        ],
+        "supporting_sources": [
+          "Bureau of Labor Statistics"
+        ]
+      },
+      {
+        "title": "424B2 - HSBC USA INC /MD/ (0000083246) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/83246/000110465926136915/0001104659-26-136915-index.htm",
+        "published": "2026-12-14T15:36:16-05:00",
+        "publication_timestamp": "2026-12-14T20:36:16+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:36:16-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001104659-26-136915 Size: 1 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/83246/000110465926136915/0001104659-26-136915-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - EQT XI (No.1) EUR SCSp (0002089236) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2089236/000208923626000001/0002089236-26-000001-index.htm",
+        "published": "2026-12-14T15:35:02-05:00",
+        "publication_timestamp": "2026-12-14T20:35:02+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:35:02-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002089236-26-000001 Size: 13 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2089236/000208923626000001/0002089236-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - ROYAL BANK OF CANADA (0001000275) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1000275/000095010326019215/0000950103-26-019215-index.htm",
+        "published": "2026-12-14T15:35:01-05:00",
+        "publication_timestamp": "2026-12-14T20:35:01+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:35:01-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019215 Size: 146 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1000275/000095010326019215/0000950103-26-019215-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D - Peak Season REIT, LLC (0002167443) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2167443/000216744326000003/0002167443-26-000003-index.htm",
+        "published": "2026-12-14T15:33:39-05:00",
+        "publication_timestamp": "2026-12-14T20:33:39+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:33:39-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002167443-26-000003 Size: 11 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2167443/000216744326000003/0002167443-26-000003-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "253G2 - Agentiq Sports 1 Series LLC (0002105654) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2105654/000109690626001977/0001096906-26-001977-index.htm",
+        "published": "2026-12-14T15:32:37-05:00",
+        "publication_timestamp": "2026-12-14T20:32:37+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:32:37-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001096906-26-001977 Size: 16 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2105654/000109690626001977/0001096906-26-001977-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - JPMorgan Chase Financial Co. LLC (0001665650) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1665650/000121390026129277/0001213900-26-129277-index.htm",
+        "published": "2026-12-14T15:31:49-05:00",
+        "publication_timestamp": "2026-12-14T20:31:49+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:49-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001213900-26-129277 Size: 2 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1665650/000121390026129277/0001213900-26-129277-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1665650/000121390026129276/0001213900-26-129276-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/19617/000121390026129277/0001213900-26-129277-index.htm",
+        "published": "2026-12-14T15:31:49-05:00",
+        "publication_timestamp": "2026-12-14T20:31:49+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:49-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001213900-26-129277 Size: 2 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/19617/000121390026129277/0001213900-26-129277-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/19617/000121390026129276/0001213900-26-129276-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "497 - PACE SELECT ADVISORS TRUST (0000930007) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/930007/000110465926136911/0001104659-26-136911-index.htm",
+        "published": "2026-12-14T15:31:43-05:00",
+        "publication_timestamp": "2026-12-14T20:31:43+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:43-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001104659-26-136911 Size: 1 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/930007/000110465926136911/0001104659-26-136911-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "FWP - Citigroup Global Markets Holdings Inc. (0000200245) (Subject)",
+        "link": "https://www.sec.gov/Archives/edgar/data/200245/000095010326019214/0000950103-26-019214-index.htm",
+        "published": "2026-12-14T15:31:32-05:00",
+        "publication_timestamp": "2026-12-14T20:31:32+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:32-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019214 Size: 44 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/200245/000095010326019214/0000950103-26-019214-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D - Stout Park LLC (0002170166) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2170166/000217016626000001/0002170166-26-000001-index.htm",
+        "published": "2026-12-14T15:31:22-05:00",
+        "publication_timestamp": "2026-12-14T20:31:22+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:22-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002170166-26-000001 Size: 9 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2170166/000217016626000001/0002170166-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - SAFFA Fund I, LP (0002005254) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2005254/000200525426000001/0002005254-26-000001-index.htm",
+        "published": "2026-12-14T15:31:11-05:00",
+        "publication_timestamp": "2026-12-14T20:31:11+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:31:11-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002005254-26-000001 Size: 9 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2005254/000200525426000001/0002005254-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "FWP - BANK OF MONTREAL /CAN/ (0000927971) (Subject)",
+        "link": "https://www.sec.gov/Archives/edgar/data/927971/000121465926015411/0001214659-26-015411-index.htm",
+        "published": "2026-12-14T15:29:46-05:00",
+        "publication_timestamp": "2026-12-14T20:29:46+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:29:46-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001214659-26-015411 Size: 150 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/927971/000121465926015411/0001214659-26-015411-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/927971/000121465926015410/0001214659-26-015410-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/927971/000121465926015409/0001214659-26-015409-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D - SCG LIU, LLC (0002166435) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2166435/000216643526000001/0002166435-26-000001-index.htm",
+        "published": "2026-12-14T15:28:38-05:00",
+        "publication_timestamp": "2026-12-14T20:28:38+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:28:38-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002166435-26-000001 Size: 7 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2166435/000216643526000001/0002166435-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D - Magnetar AI Quant Equity Fund Ltd (0002161157) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2161157/000216115726000001/0002161157-26-000001-index.htm",
+        "published": "2026-12-14T15:28:24-05:00",
+        "publication_timestamp": "2026-12-14T20:28:24+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:28:24-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002161157-26-000001 Size: 11 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2161157/000216115726000001/0002161157-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "FWP - CITIGROUP INC (0000831001) (Subject)",
+        "link": "https://www.sec.gov/Archives/edgar/data/831001/000095010326019213/0000950103-26-019213-index.htm",
+        "published": "2026-12-14T15:28:10-05:00",
+        "publication_timestamp": "2026-12-14T20:28:10+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:28:10-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019213 Size: 44 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/831001/000095010326019213/0000950103-26-019213-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "13F-HR/A - JOHNSON & JOHNSON (0000200406) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/200406/000090445426000650/0000904454-26-000650-index.htm",
+        "published": "2026-12-14T15:28:00-05:00",
+        "publication_timestamp": "2026-12-14T20:28:00+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:28:00-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000904454-26-000650 Size: 12 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/200406/000090445426000650/0000904454-26-000650-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - BARCLAYS BANK PLC (0000312070) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/312070/000095010326019212/0000950103-26-019212-index.htm",
+        "published": "2026-12-14T15:27:54-05:00",
+        "publication_timestamp": "2026-12-14T20:27:54+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:27:54-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019212 Size: 192 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/312070/000095010326019212/0000950103-26-019212-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "485BPOS - WisdomTree Trust (0001350487) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015408/0001214659-26-015408-index.htm",
+        "published": "2026-12-14T15:25:54-05:00",
+        "publication_timestamp": "2026-12-14T20:25:54+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:54-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001214659-26-015408 Size: 1 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015408/0001214659-26-015408-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - SCH Diversifying Fund-A, LLC (0002100611) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2100611/000210061126000001/0002100611-26-000001-index.htm",
+        "published": "2026-12-14T15:25:46-05:00",
+        "publication_timestamp": "2026-12-14T20:25:46+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:46-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002100611-26-000001 Size: 8 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2100611/000210061126000001/0002100611-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "S-1/A - Fairmount Biotech Opportunities Corp. (0002160342) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm",
+        "published": "2026-12-14T15:25:21-05:00",
+        "publication_timestamp": "2026-12-14T20:25:21+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:21-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001104659-26-136906 Size: 1 MB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - Wells Fargo Finance LLC (0001738143) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1738143/000183988226060249/0001839882-26-060249-index.htm",
+        "published": "2026-12-14T15:25:09-05:00",
+        "publication_timestamp": "2026-12-14T20:25:09+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:09-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001839882-26-060249 Size: 514 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1738143/000183988226060249/0001839882-26-060249-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - WELLS FARGO & COMPANY/MN (0000072971) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/72971/000183988226060249/0001839882-26-060249-index.htm",
+        "published": "2026-12-14T15:25:09-05:00",
+        "publication_timestamp": "2026-12-14T20:25:09+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:09-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001839882-26-060249 Size: 514 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/72971/000183988226060249/0001839882-26-060249-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "485BXT - ALPS ETF Trust (0001414040) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1414040/000139834426021785/0001398344-26-021785-index.htm",
+        "published": "2026-12-14T15:25:04-05:00",
+        "publication_timestamp": "2026-12-14T20:25:04+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:25:04-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001398344-26-021785 Size: 22 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1414040/000139834426021785/0001398344-26-021785-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - Sands Capital Horizons Public Equity Partners Fund, L.P. (0002091750) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2091750/000209175026000001/0002091750-26-000001-index.htm",
+        "published": "2026-12-14T15:24:41-05:00",
+        "publication_timestamp": "2026-12-14T20:24:41+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:24:41-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002091750-26-000001 Size: 9 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2091750/000209175026000001/0002091750-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - GS Finance Corp. (0001419828) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1419828/000095010326019211/0000950103-26-019211-index.htm",
+        "published": "2026-12-14T15:24:34-05:00",
+        "publication_timestamp": "2026-12-14T20:24:34+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:24:34-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019211 Size: 348 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1419828/000095010326019211/0000950103-26-019211-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - GOLDMAN SACHS GROUP INC (0000886982) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/886982/000095010326019211/0000950103-26-019211-index.htm",
+        "published": "2026-12-14T15:24:34-05:00",
+        "publication_timestamp": "2026-12-14T20:24:34+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:24:34-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0000950103-26-019211 Size: 348 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/886982/000095010326019211/0000950103-26-019211-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "N-CEN - Yorkville America Investment Trust (0001040674) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1040674/000119312526495851/0001193125-26-495851-index.htm",
+        "published": "2026-12-14T15:22:40-05:00",
+        "publication_timestamp": "2026-12-14T20:22:40+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:22:40-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001193125-26-495851 Size: 97 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1040674/000119312526495851/0001193125-26-495851-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - EQT XI (No.2) USD SCSp (0002089233) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2089233/000208923326000001/0002089233-26-000001-index.htm",
+        "published": "2026-12-14T15:22:08-05:00",
+        "publication_timestamp": "2026-12-14T20:22:08+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:22:08-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002089233-26-000001 Size: 13 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2089233/000208923326000001/0002089233-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - BofA Finance LLC (0001682472) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426039151/0001918704-26-039151-index.htm",
+        "published": "2026-12-14T15:22:07-05:00",
+        "publication_timestamp": "2026-12-14T20:22:07+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:22:07-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001918704-26-039151 Size: 972 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1682472/000191870426039151/0001918704-26-039151-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/1682472/000191870426039150/0001918704-26-039150-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "424B2 - BANK OF AMERICA CORP /DE/ (0000070858) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/70858/000191870426039151/0001918704-26-039151-index.htm",
+        "published": "2026-12-14T15:22:07-05:00",
+        "publication_timestamp": "2026-12-14T20:22:07+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:22:07-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001918704-26-039151 Size: 972 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/70858/000191870426039151/0001918704-26-039151-index.htm",
+          "https://www.sec.gov/Archives/edgar/data/70858/000191870426039150/0001918704-26-039150-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D/A - GMO Climate Change Select Transition Investment Fund, a sub-fund of GMO Investments ICAV (0001966904) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/1966904/000196690426000001/0001966904-26-000001-index.htm",
+        "published": "2026-12-14T15:20:31-05:00",
+        "publication_timestamp": "2026-12-14T20:20:31+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:20:31-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0001966904-26-000001 Size: 9 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/1966904/000196690426000001/0001966904-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "D - Texas Water ELP Holdings Company, Inc (0002169457) (Filer)",
+        "link": "https://www.sec.gov/Archives/edgar/data/2169457/000216945726000001/0002169457-26-000001-index.htm",
+        "published": "2026-12-14T15:18:57-05:00",
+        "publication_timestamp": "2026-12-14T20:18:57+00:00",
+        "publication_timestamp_raw": "2026-12-14T15:18:57-05:00",
+        "summary": "Filed: 2026-12-14 AccNo: 0002169457-26-000001 Size: 6 KB",
+        "access": "extractive_excerpt",
+        "source": "sec",
+        "source_name": "U.S. Securities and Exchange Commission",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.sec.gov/Archives/edgar/data/2169457/000216945726000001/0002169457-26-000001-index.htm"
+        ],
+        "supporting_sources": [
+          "U.S. Securities and Exchange Commission"
+        ]
+      },
+      {
+        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 17:52:09 GMT",
+        "publication_timestamp": "2026-12-14T17:52:09+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:52:09 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "publication_timestamp": "2026-12-14T12:31:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "publication_timestamp": "2026-12-14T12:53:07+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+        "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 00:03:30 GMT",
+        "publication_timestamp": "2026-12-13T00:03:30+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 00:03:30 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Should I ask my family to pay towards Christmas dinner?",
+        "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "publication_timestamp": "2026-12-14T00:01:45+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Anthropic boss says 'we don't know how' AI models work",
+        "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "publication_timestamp": "2026-12-14T04:45:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+        "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "publication_timestamp": "2026-12-13T00:27:57+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Palace warning over Andrew bankers' North Korea links",
+        "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "publication_timestamp": "2026-12-13T06:01:25+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "How to keep your parcels safe from thieves ahead of Christmas",
+        "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "publication_timestamp": "2026-12-13T01:30:35+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "publication_timestamp": "2026-12-12T11:14:55+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "publication_timestamp": "2026-12-11T21:49:15+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "publication_timestamp": "2026-12-11T10:07:51+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Lego owner set to take over UK theme park giant",
+        "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 12 Dec 2026 07:25:38 GMT",
+        "publication_timestamp": "2026-12-12T07:25:38+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 07:25:38 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "publication_timestamp": "2026-12-11T13:47:05+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+        "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "publication_timestamp": "2026-12-11T00:01:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "NHS contract with Palantir to cost three times original estimate",
+        "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:44:53 GMT",
+        "publication_timestamp": "2026-12-11T13:44:53+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:44:53 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+        "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 01:34:21 GMT",
+        "publication_timestamp": "2026-12-11T01:34:21+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 01:34:21 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "What GWR renationalisation means for passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 06:20:05 GMT",
+        "publication_timestamp": "2026-12-11T06:20:05+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 06:20:05 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 04:44:15 GMT",
+        "publication_timestamp": "2026-12-11T04:44:15+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 04:44:15 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+        "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "publication_timestamp": "2026-12-10T14:17:21+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+        "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "publication_timestamp": "2026-12-10T12:48:14+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Why packaging is becoming collectable",
+        "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 00:02:31 GMT",
+        "publication_timestamp": "2026-12-11T00:02:31+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 00:02:31 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "A resurgence for the soap that grows on trees",
+        "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "publication_timestamp": "2026-12-09T00:00:08+00:00",
+        "publication_timestamp_raw": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Would you charge guests for a Christmas meal?",
+        "link": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "publication_timestamp": "2026-12-14T06:25:50+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+        "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+        "published": "Mon, 14 Dec 2026 17:51:44 GMT",
+        "publication_timestamp": "2026-12-14T17:51:44+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:51:44 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+        "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+        "published": "Mon, 14 Dec 2026 19:41:38 GMT",
+        "publication_timestamp": "2026-12-14T19:41:38+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:41:38 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+        "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+        "published": "Mon, 14 Dec 2026 20:13:44 GMT",
+        "publication_timestamp": "2026-12-14T20:13:44+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 20:13:44 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+        "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+        "published": "Mon, 14 Dec 2026 19:46:06 GMT",
+        "publication_timestamp": "2026-12-14T19:46:06+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:46:06 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+        "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+        "published": "Mon, 14 Dec 2026 20:12:47 GMT",
+        "publication_timestamp": "2026-12-14T20:12:47+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 20:12:47 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+        "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+        "published": "Mon, 14 Dec 2026 14:21:00 GMT",
+        "publication_timestamp": "2026-12-14T14:21:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:21:00 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+        "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+        "published": "Mon, 14 Dec 2026 19:47:54 GMT",
+        "publication_timestamp": "2026-12-14T19:47:54+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:47:54 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+        "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+        "publication_timestamp": "2026-12-12T12:00:01+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 12:00:01 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+        "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+        "published": "Mon, 14 Dec 2026 10:45:51 GMT",
+        "publication_timestamp": "2026-12-14T10:45:51+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 10:45:51 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+        "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+        "published": "Mon, 14 Dec 2026 18:48:42 GMT",
+        "publication_timestamp": "2026-12-14T18:48:42+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:48:42 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+        "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+        "published": "Mon, 14 Dec 2026 13:08:19 GMT",
+        "publication_timestamp": "2026-12-14T13:08:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:08:19 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+        "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+        "published": "Mon, 14 Dec 2026 19:40:23 GMT",
+        "publication_timestamp": "2026-12-14T19:40:23+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:40:23 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/principal-outage-401k.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Boeing to cut more than 800 workers in Washington state",
+        "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+        "published": "Mon, 14 Dec 2026 19:25:52 GMT",
+        "publication_timestamp": "2026-12-14T19:25:52+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:25:52 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+        "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+        "published": "Mon, 14 Dec 2026 14:32:45 GMT",
+        "publication_timestamp": "2026-12-14T14:32:45+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:32:45 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+        "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+        "published": "Mon, 14 Dec 2026 14:35:08 GMT",
+        "publication_timestamp": "2026-12-14T14:35:08+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:35:08 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+        "link": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+        "published": "Mon, 14 Dec 2026 19:32:04 GMT",
+        "publication_timestamp": "2026-12-14T19:32:04+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:32:04 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Surging demand for office space gives new life to the Chrysler Building",
+        "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+        "published": "Mon, 14 Dec 2026 15:54:20 GMT",
+        "publication_timestamp": "2026-12-14T15:54:20+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:54:20 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+        "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+        "published": "Mon, 14 Dec 2026 15:27:46 GMT",
+        "publication_timestamp": "2026-12-14T15:27:46+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:27:46 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+        "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+        "published": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "publication_timestamp": "2026-12-14T19:43:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+        "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+        "published": "Mon, 14 Dec 2026 14:40:55 GMT",
+        "publication_timestamp": "2026-12-14T14:40:55+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:40:55 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+        "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+        "published": "Thu, 10 Dec 2026 08:30:00 EST",
+        "publication_timestamp": "2026-12-10T13:30:00+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 08:30:00 EST",
+        "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the percent change in real personal income ranging from 5.7 percent in West Virginia to –0.6 percent in Iowa. Real personal income for the nation increased 2.5 percent in 2025.",
+        "access": "extractive_excerpt",
+        "source": "bea",
+        "source_name": "U.S. Bureau of Economic Analysis",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025"
+        ],
+        "supporting_sources": [
+          "U.S. Bureau of Economic Analysis"
+        ]
+      },
+      {
+        "title": "U.S. International Trade in Goods and Services, October 2026",
+        "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+        "published": "Tue, 08 Dec 2026 08:30:00 EST",
+        "publication_timestamp": "2026-12-08T13:30:00+00:00",
+        "publication_timestamp_raw": "Tue, 08 Dec 2026 08:30:00 EST",
+        "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+        "access": "extractive_excerpt",
+        "source": "bea",
+        "source_name": "U.S. Bureau of Economic Analysis",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        ],
+        "supporting_sources": [
+          "U.S. Bureau of Economic Analysis"
+        ]
+      },
+      {
+        "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "published": "Mon, 14 Dec 2026 16:00:00 +0100",
+        "publication_timestamp": "2026-12-14T15:00:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 16:00:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Frank Elderson: Interview with Milano Finanza",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+        "published": "Thu, 10 Dec 2026 08:00:00 +0100",
+        "publication_timestamp": "2026-12-10T07:00:00+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 08:00:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "published": "Wed, 09 Dec 2026 18:30:00 +0100",
+        "publication_timestamp": "2026-12-09T17:30:00+00:00",
+        "publication_timestamp_raw": "Wed, 09 Dec 2026 18:30:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Philip R. Lane: Interview with Le Monde",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+        "published": "Tue, 08 Dec 2026 08:30:00 +0100",
+        "publication_timestamp": "2026-12-08T07:30:00+00:00",
+        "publication_timestamp_raw": "Tue, 08 Dec 2026 08:30:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      }
+    ],
+    "india": [
+      {
+        "title": "Should India's bank customers be worried about their money?",
+        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "publication_timestamp": "2026-12-13T23:34:11+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+        "published": "Mon, 14 Dec 2026 08:57:27 GMT",
+        "publication_timestamp": "2026-12-14T08:57:27+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 08:57:27 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ],
+    "us": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "publication_timestamp": "2026-12-11T16:00:00+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "access": "extractive_excerpt",
+        "source": "fed",
+        "source_name": "Federal Reserve",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+        ],
+        "supporting_sources": [
+          "Federal Reserve"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "publication_timestamp": "2026-12-09T19:00:00+00:00",
+        "publication_timestamp_raw": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve issues FOMC statement",
+        "access": "extractive_excerpt",
+        "source": "fed",
+        "source_name": "Federal Reserve",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        ],
+        "supporting_sources": [
+          "Federal Reserve"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "publication_timestamp": "2026-12-09T19:00:00+00:00",
+        "publication_timestamp_raw": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "access": "extractive_excerpt",
+        "source": "fed",
+        "source_name": "Federal Reserve",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        ],
+        "supporting_sources": [
+          "Federal Reserve"
+        ]
+      },
+      {
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/bls/",
+        "published": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "publication_timestamp": "2026-12-11T15:01:02+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U.S. Export Price Index: +1.1% in Oct 2026 News Release Historical Data p - preliminary",
+        "access": "extractive_excerpt",
+        "source": "bls",
+        "source_name": "Bureau of Labor Statistics",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bls.gov/bls/"
+        ],
+        "supporting_sources": [
+          "Bureau of Labor Statistics"
+        ]
+      },
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "publication_timestamp": "2026-12-11T11:15:53+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "published": "Mon, 14 Dec 2026 13:08:20 GMT",
+        "publication_timestamp": "2026-12-14T13:08:20+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:08:20 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+        "published": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "publication_timestamp": "2026-12-14T14:31:33+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+        "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+        "published": "Mon, 14 Dec 2026 18:46:10 GMT",
+        "publication_timestamp": "2026-12-14T18:46:10+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:46:10 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+        "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+        "published": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "publication_timestamp": "2026-12-14T19:43:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+        "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+        "published": "Sat, 12 Dec 2026 12:00:01 GMT",
+        "publication_timestamp": "2026-12-12T12:00:01+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 12:00:01 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "U.S. International Trade in Goods and Services, October 2026",
+        "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+        "published": "Tue, 08 Dec 2026 08:30:00 EST",
+        "publication_timestamp": "2026-12-08T13:30:00+00:00",
+        "publication_timestamp_raw": "Tue, 08 Dec 2026 08:30:00 EST",
+        "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+        "access": "extractive_excerpt",
+        "source": "bea",
+        "source_name": "U.S. Bureau of Economic Analysis",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        ],
+        "supporting_sources": [
+          "U.S. Bureau of Economic Analysis"
+        ]
+      }
+    ],
+    "macro": [
+      {
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/bls/",
+        "published": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "publication_timestamp": "2026-12-11T15:01:02+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U.S. Export Price Index: +1.1% in Oct 2026 News Release Historical Data p - preliminary",
+        "access": "extractive_excerpt",
+        "source": "bls",
+        "source_name": "Bureau of Labor Statistics",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bls.gov/bls/"
+        ],
+        "supporting_sources": [
+          "Bureau of Labor Statistics"
+        ]
+      },
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "publication_timestamp": "2026-12-11T10:07:51+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Construction jobs shielded as visa rules tightened further",
+        "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 19:49:11 GMT",
+        "publication_timestamp": "2026-12-10T19:49:11+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 19:49:11 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+        "published": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "publication_timestamp": "2026-12-14T14:31:33+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+        "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+        "published": "Mon, 14 Dec 2026 11:57:02 GMT",
+        "publication_timestamp": "2026-12-14T11:57:02+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 11:57:02 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/bls/",
+        "published": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "publication_timestamp": "2026-12-11T15:01:02+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U.S. Export Price Index: +1.1% in Oct 2026 News Release Historical Data p - preliminary",
+        "access": "extractive_excerpt",
+        "source": "bls",
+        "source_name": "Bureau of Labor Statistics",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bls.gov/bls/"
+        ],
+        "supporting_sources": [
+          "Bureau of Labor Statistics"
+        ]
+      },
+      {
+        "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+        "published": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "publication_timestamp": "2026-12-14T14:31:33+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 14:31:33 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ],
+    "fx": [
+      {
+        "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+        "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+        "published": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "publication_timestamp": "2026-12-14T19:43:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "ECB selects design for new euro banknotes",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+        "published": "Mon, 14 Dec 2026 17:40:00 +0100",
+        "publication_timestamp": "2026-12-14T16:40:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:40:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+        "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+        "published": "Mon, 14 Dec 2026 15:00:11 GMT",
+        "publication_timestamp": "2026-12-14T15:00:11+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:00:11 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ],
+    "commodities": [
+      {
+        "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+        "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+        "published": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "publication_timestamp": "2026-12-14T19:43:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:43:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+        "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+        "published": "Mon, 14 Dec 2026 11:57:02 GMT",
+        "publication_timestamp": "2026-12-14T11:57:02+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 11:57:02 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Trade wars, real wars and the economics of the G20",
+        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "publication_timestamp": "2026-12-14T15:44:55+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "publication_timestamp": "2026-12-10T00:00:10+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "U.S. International Trade in Goods and Services, October 2026",
+        "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+        "published": "Tue, 08 Dec 2026 08:30:00 EST",
+        "publication_timestamp": "2026-12-08T13:30:00+00:00",
+        "publication_timestamp_raw": "Tue, 08 Dec 2026 08:30:00 EST",
+        "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+        "access": "extractive_excerpt",
+        "source": "bea",
+        "source_name": "U.S. Bureau of Economic Analysis",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        ],
+        "supporting_sources": [
+          "U.S. Bureau of Economic Analysis"
+        ]
+      }
+    ],
+    "earnings": [
+      {
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/bls/",
+        "published": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "publication_timestamp": "2026-12-11T15:01:02+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:01:02 -0500",
+        "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U.S. Export Price Index: +1.1% in Oct 2026 News Release Historical Data p - preliminary",
+        "access": "extractive_excerpt",
+        "source": "bls",
+        "source_name": "Bureau of Labor Statistics",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bls.gov/bls/"
+        ],
+        "supporting_sources": [
+          "Bureau of Labor Statistics"
+        ]
+      },
+      {
+        "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+        "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+        "published": "Mon, 14 Dec 2026 17:00:01 GMT",
+        "publication_timestamp": "2026-12-14T17:00:01+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:00:01 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+        "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+        "published": "Mon, 14 Dec 2026 19:34:37 GMT",
+        "publication_timestamp": "2026-12-14T19:34:37+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 19:34:37 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      },
+      {
+        "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+        "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+        "published": "Mon, 14 Dec 2026 06:49:05 GMT",
+        "publication_timestamp": "2026-12-14T06:49:05+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 06:49:05 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "cnbc",
+        "source_name": "CNBC",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+        ],
+        "supporting_sources": [
+          "CNBC"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "fed",
+      "name": "Federal Reserve",
+      "home": "https://www.federalreserve.gov/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 4,
+      "fetched_item_count": 20,
+      "retained_last_good": false
+    },
+    {
+      "id": "treasury",
+      "name": "U.S. Treasury",
+      "home": "https://home.treasury.gov/",
+      "status": "failed",
+      "last_success_timestamp": null,
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": "HTTP 404: feed request rejected",
+      "item_count": 0,
+      "fetched_item_count": 0,
+      "retained_last_good": false
+    },
+    {
+      "id": "bls",
+      "name": "Bureau of Labor Statistics",
+      "home": "https://www.bls.gov/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 1,
+      "fetched_item_count": 1,
+      "retained_last_good": false
+    },
+    {
+      "id": "eia",
+      "name": "U.S. Energy Information Administration",
+      "home": "https://www.eia.gov/",
+      "status": "failed",
+      "last_success_timestamp": null,
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": "HTTP 404: feed request rejected",
+      "item_count": 0,
+      "fetched_item_count": 0,
+      "retained_last_good": false
+    },
+    {
+      "id": "sec",
+      "name": "U.S. Securities and Exchange Commission",
+      "home": "https://www.sec.gov/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 40,
+      "fetched_item_count": 40,
+      "retained_last_good": false
+    },
+    {
+      "id": "bbc",
+      "name": "BBC Business",
+      "home": "https://www.bbc.com/news/business",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 30,
+      "fetched_item_count": 40,
+      "retained_last_good": false
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "home": "https://www.cnbc.com/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 30,
+      "fetched_item_count": 30,
+      "retained_last_good": false
+    },
+    {
+      "id": "bea",
+      "name": "U.S. Bureau of Economic Analysis",
+      "home": "https://www.bea.gov/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 2,
+      "fetched_item_count": 39,
+      "retained_last_good": false
+    },
+    {
+      "id": "ecb",
+      "name": "European Central Bank",
+      "home": "https://www.ecb.europa.eu/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:40.382886+00:00",
+      "error": null,
+      "item_count": 5,
+      "fetched_item_count": 15,
+      "retained_last_good": false
+    }
+  ],
+  "limitations": [
+    "Only permitted public feeds configured for this run are included.",
+    "Headlines and concise summaries are not evidence of full article coverage.",
+    "This report does not claim comprehensive access to paywalled financial journalism."
+  ]
+}

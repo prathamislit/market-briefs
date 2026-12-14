@@ -1,0 +1,1844 @@
+{
+  "edition": "india",
+  "market": "India",
+  "date": "2026-12-15",
+  "publication_timestamp": "2026-12-14T20:36:37.371300+00:00",
+  "retrieval_timestamp": "2026-12-14T20:36:37.371300+00:00",
+  "timezone": "Asia/Kolkata",
+  "calendar": {
+    "status": "trading_day",
+    "source": "NSE equity segment",
+    "diagnostic": "Verified against official NSE CM equity holiday payload (20 dates)"
+  },
+  "synthetic_fixture": false,
+  "unique_item_count": 75,
+  "freshness": "retrieved",
+  "sections": {
+    "overview": [
+      {
+        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 17:52:09 GMT",
+        "publication_timestamp": "2026-12-14T17:52:09+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:52:09 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "publication_timestamp": "2026-12-14T12:31:22+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "publication_timestamp": "2026-12-14T12:53:07+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+        "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 00:03:30 GMT",
+        "publication_timestamp": "2026-12-13T00:03:30+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 00:03:30 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Should I ask my family to pay towards Christmas dinner?",
+        "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "publication_timestamp": "2026-12-14T00:01:45+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Anthropic boss says 'we don't know how' AI models work",
+        "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "publication_timestamp": "2026-12-14T04:45:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+        "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "publication_timestamp": "2026-12-13T00:27:57+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Palace warning over Andrew bankers' North Korea links",
+        "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "publication_timestamp": "2026-12-13T06:01:25+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "How to keep your parcels safe from thieves ahead of Christmas",
+        "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "publication_timestamp": "2026-12-13T01:30:35+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "publication_timestamp": "2026-12-12T11:14:55+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "publication_timestamp": "2026-12-11T21:49:15+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "publication_timestamp": "2026-12-11T10:07:51+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Lego owner set to take over UK theme park giant",
+        "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 12 Dec 2026 07:25:38 GMT",
+        "publication_timestamp": "2026-12-12T07:25:38+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 07:25:38 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "publication_timestamp": "2026-12-11T13:47:05+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+        "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "publication_timestamp": "2026-12-11T00:01:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "NHS contract with Palantir to cost three times original estimate",
+        "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:44:53 GMT",
+        "publication_timestamp": "2026-12-11T13:44:53+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:44:53 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+        "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 01:34:21 GMT",
+        "publication_timestamp": "2026-12-11T01:34:21+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 01:34:21 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "What GWR renationalisation means for passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 06:20:05 GMT",
+        "publication_timestamp": "2026-12-11T06:20:05+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 06:20:05 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 04:44:15 GMT",
+        "publication_timestamp": "2026-12-11T04:44:15+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 04:44:15 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+        "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "publication_timestamp": "2026-12-10T14:17:21+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+        "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "publication_timestamp": "2026-12-10T12:48:14+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Why packaging is becoming collectable",
+        "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 00:02:31 GMT",
+        "publication_timestamp": "2026-12-11T00:02:31+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 00:02:31 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "A resurgence for the soap that grows on trees",
+        "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "publication_timestamp": "2026-12-09T00:00:08+00:00",
+        "publication_timestamp_raw": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Would you charge guests for a Christmas meal?",
+        "link": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "publication_timestamp": "2026-12-14T06:25:50+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+        "published": "Mon, 14 Dec 2026 21:07:55 +0530",
+        "publication_timestamp": "2026-12-14T15:37:55+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 21:07:55 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+        "published": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "publication_timestamp": "2026-12-14T13:08:43+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+        "published": "Mon, 14 Dec 2026 18:25:07 +0530",
+        "publication_timestamp": "2026-12-14T12:55:07+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:25:07 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms",
+        "published": "Mon, 14 Dec 2026 17:38:13 +0530",
+        "publication_timestamp": "2026-12-14T12:08:13+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:38:13 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharat-forge-eternal-among-the-latest-stock-holdings-of-government-of-singapore-check-the-full-list/slideshow/136727675.cms",
+        "published": "Mon, 14 Dec 2026 17:31:26 +0530",
+        "publication_timestamp": "2026-12-14T12:01:26+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:31:26 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/bharat-forge-eternal-among-the-latest-stock-holdings-of-government-of-singapore-check-the-full-list/slideshow/136727675.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India bonds tread water as market awaits CPI data",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
+        "published": "Mon, 14 Dec 2026 13:56:46 +0530",
+        "publication_timestamp": "2026-12-14T08:26:46+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:56:46 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms",
+        "published": "Mon, 14 Dec 2026 13:04:38 +0530",
+        "publication_timestamp": "2026-12-14T07:34:38+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:04:38 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Alphabet vs Meta: Which AI stock is a better buy for 2027?",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-vs-meta-which-ai-stock-is-a-better-buy-for-2027/slideshow/136718697.cms",
+        "published": "Mon, 14 Dec 2026 12:31:02 +0530",
+        "publication_timestamp": "2026-12-14T07:01:02+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 12:31:02 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-vs-meta-which-ai-stock-is-a-better-buy-for-2027/slideshow/136718697.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms",
+        "published": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "publication_timestamp": "2026-12-14T05:50:04+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "12 IPOs to track this week. Check price bands, issue sizes before subscription",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms",
+        "published": "Mon, 14 Dec 2026 10:47:19 +0530",
+        "publication_timestamp": "2026-12-14T05:17:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 10:47:19 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Apollo Tyres among 4 stocks showing White Marubozu Pattern",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/apollo-tyres-among-4-stocks-showing-white-marubozu-pattern/slideshow/136715028.cms",
+        "published": "Mon, 14 Dec 2026 09:12:54 +0530",
+        "publication_timestamp": "2026-12-14T03:42:54+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 09:12:54 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/apollo-tyres-among-4-stocks-showing-white-marubozu-pattern/slideshow/136715028.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "TVS Motor Company among 3 stocks showing RSI Trending Up",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tvs-motor-company-among-3-stocks-showing-rsi-trending-up/slideshow/136714816.cms",
+        "published": "Mon, 14 Dec 2026 09:04:00 +0530",
+        "publication_timestamp": "2026-12-14T03:34:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 09:04:00 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/tvs-motor-company-among-3-stocks-showing-rsi-trending-up/slideshow/136714816.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Positive Breakout: These 5 stocks closed above their 200-DMAs",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136714332.cms",
+        "published": "Mon, 14 Dec 2026 08:21:11 +0530",
+        "publication_timestamp": "2026-12-14T02:51:11+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 08:21:11 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136714332.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Dollar firms as traders await slew of key central bank decisions",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
+        "published": "Mon, 14 Dec 2026 07:41:17 +0530",
+        "publication_timestamp": "2026-12-14T02:11:17+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:41:17 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Wall Street banks see more gains ahead for emerging-market bonds",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
+        "published": "Mon, 14 Dec 2026 07:29:47 +0530",
+        "publication_timestamp": "2026-12-14T01:59:47+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:29:47 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
+        "published": "Mon, 14 Dec 2026 07:09:21 +0530",
+        "publication_timestamp": "2026-12-14T01:39:21+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:09:21 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Tech turbulence set to fuel more volatility spikes in 2027",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
+        "published": "Mon, 14 Dec 2026 06:42:24 +0530",
+        "publication_timestamp": "2026-12-14T01:12:24+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 06:42:24 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+        "published": "Mon, 14 Dec 2026 06:21:09 +0530",
+        "publication_timestamp": "2026-12-14T00:51:09+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 06:21:09 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
+        "published": "Sun, 13 Dec 2026 15:08:31 +0530",
+        "publication_timestamp": "2026-12-13T09:38:31+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 15:08:31 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+        "published": "Sun, 13 Dec 2026 14:01:16 +0530",
+        "publication_timestamp": "2026-12-13T08:31:16+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 14:01:16 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+        "published": "Sun, 13 Dec 2026 11:52:35 +0530",
+        "publication_timestamp": "2026-12-13T06:22:35+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 11:52:35 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+        "published": "Sun, 13 Dec 2026 11:34:56 +0530",
+        "publication_timestamp": "2026-12-13T06:04:56+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 11:34:56 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "4 penny stocks plunge up to 73% in six months",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-73-in-six-months/slideshow/136694051.cms",
+        "published": "Sun, 13 Dec 2026 10:07:57 +0530",
+        "publication_timestamp": "2026-12-13T04:37:57+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 10:07:57 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-73-in-six-months/slideshow/136694051.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Titan Company to raise Rs 2,500 crore through NCDs",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
+        "published": "Sat, 12 Dec 2026 17:43:14 +0530",
+        "publication_timestamp": "2026-12-12T12:13:14+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 17:43:14 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
+        "published": "Sat, 12 Dec 2026 15:20:34 +0530",
+        "publication_timestamp": "2026-12-12T09:50:34+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 15:20:34 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "published": "Mon, 14 Dec 2026 16:00:00 +0100",
+        "publication_timestamp": "2026-12-14T15:00:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 16:00:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Frank Elderson: Interview with Milano Finanza",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+        "published": "Thu, 10 Dec 2026 08:00:00 +0100",
+        "publication_timestamp": "2026-12-10T07:00:00+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 08:00:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "published": "Wed, 09 Dec 2026 18:30:00 +0100",
+        "publication_timestamp": "2026-12-09T17:30:00+00:00",
+        "publication_timestamp_raw": "Wed, 09 Dec 2026 18:30:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      },
+      {
+        "title": "Philip R. Lane: Interview with Le Monde",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+        "published": "Tue, 08 Dec 2026 08:30:00 +0100",
+        "publication_timestamp": "2026-12-08T07:30:00+00:00",
+        "publication_timestamp_raw": "Tue, 08 Dec 2026 08:30:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      }
+    ],
+    "india": [
+      {
+        "title": "Should India's bank customers be worried about their money?",
+        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "publication_timestamp": "2026-12-13T23:34:11+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+        "published": "Mon, 14 Dec 2026 18:25:07 +0530",
+        "publication_timestamp": "2026-12-14T12:55:07+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:25:07 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
+        "published": "Mon, 14 Dec 2026 18:23:15 +0530",
+        "publication_timestamp": "2026-12-14T12:53:15+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:23:15 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India bonds gain as inflation print undershoots forecasts",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+        "published": "Mon, 14 Dec 2026 18:21:19 +0530",
+        "publication_timestamp": "2026-12-14T12:51:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:21:19 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms",
+        "published": "Mon, 14 Dec 2026 17:55:01 +0530",
+        "publication_timestamp": "2026-12-14T12:25:01+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:55:01 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+        "published": "Mon, 14 Dec 2026 15:57:27 +0530",
+        "publication_timestamp": "2026-12-14T10:27:27+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:57:27 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
+        "published": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "publication_timestamp": "2026-12-14T08:27:31+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India bonds tread water as market awaits CPI data",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
+        "published": "Mon, 14 Dec 2026 13:56:46 +0530",
+        "publication_timestamp": "2026-12-14T08:26:46+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:56:46 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+        "published": "Mon, 14 Dec 2026 13:52:40 +0530",
+        "publication_timestamp": "2026-12-14T08:22:40+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:52:40 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India rate swaps signal traders see end to RBI’s hiking cycle",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+        "published": "Mon, 14 Dec 2026 08:29:18 +0530",
+        "publication_timestamp": "2026-12-14T02:59:18+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 08:29:18 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+        "published": "Sun, 13 Dec 2026 13:11:18 +0530",
+        "publication_timestamp": "2026-12-13T07:41:18+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 13:11:18 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+        "published": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "publication_timestamp": "2026-12-13T06:01:25+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
+        "published": "Sat, 12 Dec 2026 17:08:44 +0530",
+        "publication_timestamp": "2026-12-12T11:38:44+00:00",
+        "publication_timestamp_raw": "Sat, 12 Dec 2026 17:08:44 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "us": [
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "publication_timestamp": "2026-12-11T11:15:53+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+        "published": "Mon, 14 Dec 2026 20:09:52 +0530",
+        "publication_timestamp": "2026-12-14T14:39:52+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 20:09:52 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+        "published": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "publication_timestamp": "2026-12-14T13:08:43+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
+        "published": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "publication_timestamp": "2026-12-14T02:06:40+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+        "published": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "publication_timestamp": "2026-12-13T06:01:25+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "macro": [
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "publication_timestamp": "2026-12-11T10:07:51+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Construction jobs shielded as visa rules tightened further",
+        "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 19:49:11 GMT",
+        "publication_timestamp": "2026-12-10T19:49:11+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 19:49:11 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "India bonds gain as inflation print undershoots forecasts",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+        "published": "Mon, 14 Dec 2026 18:21:19 +0530",
+        "publication_timestamp": "2026-12-14T12:51:19+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:21:19 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
+        "published": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "publication_timestamp": "2026-12-14T08:27:31+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms",
+        "published": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "publication_timestamp": "2026-12-14T05:50:04+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "OYO IPO Day 2 Live Updates: OYO IPO gets subscribed over 80% on day 2; retail quota fully booked. Should you apply?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms",
+        "published": "Mon, 14 Dec 2026 09:56:04 +0530",
+        "publication_timestamp": "2026-12-14T04:26:04+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 09:56:04 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "rates": [
+      {
+        "title": "India rate swaps signal traders see end to RBI’s hiking cycle",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+        "published": "Mon, 14 Dec 2026 08:29:18 +0530",
+        "publication_timestamp": "2026-12-14T02:59:18+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 08:29:18 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
+        "published": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "publication_timestamp": "2026-12-14T02:06:40+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+        "published": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "publication_timestamp": "2026-12-13T06:01:25+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 11:31:25 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "fx": [
+      {
+        "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+        "published": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "publication_timestamp": "2026-12-14T13:08:43+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 18:38:43 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+        "published": "Mon, 14 Dec 2026 15:57:27 +0530",
+        "publication_timestamp": "2026-12-14T10:27:27+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:57:27 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
+        "published": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "publication_timestamp": "2026-12-14T08:27:31+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 13:57:31 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Dollar firms as traders await slew of key central bank decisions",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
+        "published": "Mon, 14 Dec 2026 07:41:17 +0530",
+        "publication_timestamp": "2026-12-14T02:11:17+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:41:17 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "ECB selects design for new euro banknotes",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+        "published": "Mon, 14 Dec 2026 17:40:00 +0100",
+        "publication_timestamp": "2026-12-14T16:40:00+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:40:00 +0100",
+        "summary": "",
+        "access": "headline_only",
+        "source": "ecb",
+        "source_name": "European Central Bank",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        ],
+        "supporting_sources": [
+          "European Central Bank"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "JSW Energy among 5 stocks closing above VWAP",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-energy-among-5-stocks-closing-above-vwap/slideshow/136715203.cms",
+        "published": "Mon, 14 Dec 2026 09:23:40 +0530",
+        "publication_timestamp": "2026-12-14T03:53:40+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 09:23:40 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/jsw-energy-among-5-stocks-closing-above-vwap/slideshow/136715203.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+        "published": "Sun, 13 Dec 2026 13:11:18 +0530",
+        "publication_timestamp": "2026-12-13T07:41:18+00:00",
+        "publication_timestamp_raw": "Sun, 13 Dec 2026 13:11:18 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "commodities": [
+      {
+        "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
+        "published": "Mon, 14 Dec 2026 16:33:24 +0530",
+        "publication_timestamp": "2026-12-14T11:03:24+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 16:33:24 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
+        "published": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "publication_timestamp": "2026-12-14T02:06:40+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 07:36:40 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Trade wars, real wars and the economics of the G20",
+        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "publication_timestamp": "2026-12-14T15:44:55+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "publication_timestamp": "2026-12-11T13:53:36+00:00",
+        "publication_timestamp_raw": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "publication_timestamp": "2026-12-10T00:00:10+00:00",
+        "publication_timestamp_raw": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "summary": "",
+        "access": "headline_only",
+        "source": "bbc",
+        "source_name": "BBC Business",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
+        ],
+        "supporting_sources": [
+          "BBC Business"
+        ]
+      },
+      {
+        "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms",
+        "published": "Mon, 14 Dec 2026 17:55:01 +0530",
+        "publication_timestamp": "2026-12-14T12:25:01+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 17:55:01 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "title": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms",
+        "published": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "publication_timestamp": "2026-12-14T05:50:04+00:00",
+        "publication_timestamp_raw": "Mon, 14 Dec 2026 11:20:04 +0530",
+        "summary": "",
+        "access": "headline_only",
+        "source": "economic_times",
+        "source_name": "The Economic Times",
+        "publication_freshness": "since_previous_edition",
+        "supporting_links": [
+          "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms"
+        ],
+        "supporting_sources": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "earnings": []
+  },
+  "sources": [
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India",
+      "home": "https://www.rbi.org.in/",
+      "status": "failed",
+      "last_success_timestamp": null,
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": "HTTP 404: feed request rejected",
+      "item_count": 0,
+      "fetched_item_count": 0,
+      "retained_last_good": false
+    },
+    {
+      "id": "sebi",
+      "name": "Securities and Exchange Board of India",
+      "home": "https://www.sebi.gov.in/",
+      "status": "unconfigured",
+      "last_success_timestamp": null,
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": "No permitted public feed configured",
+      "item_count": 0,
+      "fetched_item_count": 0,
+      "retained_last_good": false
+    },
+    {
+      "id": "eia",
+      "name": "U.S. Energy Information Administration",
+      "home": "https://www.eia.gov/",
+      "status": "failed",
+      "last_success_timestamp": null,
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": "HTTP 404: feed request rejected",
+      "item_count": 0,
+      "fetched_item_count": 0,
+      "retained_last_good": false
+    },
+    {
+      "id": "bbc",
+      "name": "BBC Business",
+      "home": "https://www.bbc.com/news/business",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": null,
+      "item_count": 30,
+      "fetched_item_count": 40,
+      "retained_last_good": false
+    },
+    {
+      "id": "economic_times",
+      "name": "The Economic Times",
+      "home": "https://economictimes.indiatimes.com/markets",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": null,
+      "item_count": 40,
+      "fetched_item_count": 40,
+      "retained_last_good": false
+    },
+    {
+      "id": "ecb",
+      "name": "European Central Bank",
+      "home": "https://www.ecb.europa.eu/",
+      "status": "ok",
+      "last_success_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "attempt_timestamp": "2026-12-14T20:36:37.371300+00:00",
+      "error": null,
+      "item_count": 5,
+      "fetched_item_count": 15,
+      "retained_last_good": false
+    }
+  ],
+  "limitations": [
+    "Only permitted public feeds configured for this run are included.",
+    "Headlines and concise summaries are not evidence of full article coverage.",
+    "This report does not claim comprehensive access to paywalled financial journalism."
+  ]
+}
