@@ -10,7 +10,7 @@ from build_briefs import DOCS, atomic_write
 
 
 def record(directory=DOCS, now=None, environ=None):
-    environ = environ or os.environ
+    environ = os.environ if environ is None else environ
     now = now or datetime.now(timezone.utc)
     run_id = environ.get("GITHUB_RUN_ID", "local")
     attempt = environ.get("GITHUB_RUN_ATTEMPT", "1")
@@ -31,7 +31,21 @@ def record(directory=DOCS, now=None, environ=None):
                   for key in ("tests", "replay", "generate", "daily")},
         "edition_collection_failed": environ.get("COLLECTION_FAILED", "unknown"),
     }
+    event["failed_steps"] = [key for key, outcome in event["steps"].items()
+                             if outcome in ("failure", "cancelled")]
+    event["status"] = ("failed" if event["failed_steps"] else
+                       "collection_degraded" if event["edition_collection_failed"] == "1" else
+                       "ready" if all(value == "success" for value in event["steps"].values()) else
+                       "incomplete")
+    event["run_url"] = (f"https://github.com/{environ['GITHUB_REPOSITORY']}/actions/runs/{run_id}"
+                        if environ.get("GITHUB_REPOSITORY") and run_id.isdigit() else None)
     atomic_write(destination, json.dumps(event, indent=2) + "\n")
+    summary = environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as output:
+            output.write(f"\n## Publishing receipt\nStatus: {event['status']}\n\n")
+            for step, outcome in event["steps"].items():
+                output.write(f"- {step}: {outcome}\n")
     # The edition manifest records only edition artifacts. Workflow attempts
     # receive their own index, leaving existing report links unchanged.
     manifest_path = runs / "workflow-manifest.json"

@@ -27,12 +27,23 @@ class DailyReportTests(unittest.TestCase):
         self.assertEqual(len(result["sections"]["earnings"]["entries"]), 1)
 
     def test_no_consensus_or_reaction_inferred_from_earnings_headline(self):
-        result = compose_daily_report(self.briefs)
+        result = compose_daily_report(self.briefs, generated_at="2026-11-24T04:00:00+00:00")
         lead = result["sections"]["earnings"]["entries"][0]
         self.assertEqual(lead["claim_type"], "source_headline")
         self.assertNotIn("expectation", lead)
         self.assertNotIn("price_reaction", lead)
         self.assertIn("Consensus comparisons", result["sections"]["earnings"]["missing"][0])
+
+    def test_headline_freshness_boundary_and_future_dates(self):
+        cases = [("2026-11-30T11:59:59+00:00", 1),
+                 ("2026-11-30T12:00:00+00:00", 1),
+                 ("2026-11-30T12:00:01+00:00", 0),
+                 ("2030-01-01T00:00:00+00:00", 0),
+                 ("2026-11-23T11:59:59+00:00", 0)]
+        for clock, expected in cases:
+            with self.subTest(clock=clock):
+                report = compose_daily_report(self.briefs, generated_at=clock)
+                self.assertEqual(len(report["sections"]["earnings"]["entries"]), expected)
 
     def test_labor_earnings_and_profit_booking_are_not_company_results(self):
         cards = [{"title": title, "source": "bls", "link": "https://www.bls.gov/news.release/",
@@ -81,7 +92,7 @@ class DailyReportTests(unittest.TestCase):
             compose_daily_report(self.briefs, newsletters={"issues": [{"body_text": "private"}]})
 
     def test_source_status_and_links_survive_json_and_markdown(self):
-        result = compose_daily_report(self.briefs)
+        result = compose_daily_report(self.briefs, generated_at="2026-11-24T04:00:00+00:00")
         self.assertEqual(result["sections"]["source_register"]["entries"][0]["status"], "ok")
         self.assertIn("BBC Business", render_markdown(result))
         self.assertIn("https://example.org/report", render_markdown(result))
@@ -89,7 +100,7 @@ class DailyReportTests(unittest.TestCase):
 
     def test_failed_sources_do_not_make_register_available(self):
         self.briefs["us"]["sources"][0]["status"] = "fetch_failed"
-        result = compose_daily_report(self.briefs)
+        result = compose_daily_report(self.briefs, generated_at="2026-11-24T04:00:00+00:00")
         self.assertEqual(result["sections"]["source_register"]["status"], "unavailable")
 
     def test_watchlist_has_dated_primary_event_without_forecasting(self):

@@ -6,6 +6,8 @@ on:
     paths:
       - 'src/**'
       - 'config/**'
+      - 'tests/**'
+      - 'scripts/**'
       - requirements.txt
       - .python-version
       - .github/workflows/build.yml
@@ -121,6 +123,8 @@ jobs:
           retention-days: 1
 
   deploy:
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     needs: build
     if: needs.build.outputs.changed == 'true'
     runs-on: ubuntu-24.04
@@ -138,12 +142,39 @@ jobs:
 
   collection-health:
     needs: [build, deploy]
-    if: always() && needs.build.result == 'success' && needs.build.outputs.collection_failed == '1'
+    if: always()
     runs-on: ubuntu-24.04
-    timeout-minutes: 1
+    timeout-minutes: 3
     permissions: {}
     steps:
-      - name: Report collection outage
+      - name: Report publishing health
+        env:
+          BUILD_RESULT: ${{ needs.build.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          COLLECTION_FAILED: ${{ needs.build.outputs.collection_failed }}
+          PUBLISHED_URL: ${{ needs.deploy.outputs.page_url }}
         run: |
-          echo "::error::An edition failed collection. Inspect collector logs and published source diagnostics. Successful editions were not blocked."
-          exit 1
+          echo "Build: $BUILD_RESULT; deploy: $DEPLOY_RESULT; collection: $COLLECTION_FAILED" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$BUILD_RESULT" != success || "$DEPLOY_RESULT" != success || "$COLLECTION_FAILED" == 1 ]]; then
+            echo "::error::Publishing unhealthy. Inspect the failing build or deploy step and archived workflow receipt; prior published reports remain unchanged."
+            exit 1
+          fi
+          python3 - <<'VERIFY'
+          import json, os, time, urllib.request
+          base = os.environ['PUBLISHED_URL'].rstrip('/')
+          filename = f"workflow-{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}.json"
+          url = f"{base}/runs/{filename}"
+          for attempt in range(6):
+              try:
+                  with urllib.request.urlopen(url, timeout=15) as response:
+                      receipt = json.load(response)
+                  assert receipt['run_id'] == os.environ['GITHUB_RUN_ID']
+                  assert receipt['attempt'] == os.environ['GITHUB_RUN_ATTEMPT']
+                  assert receipt['status'] == 'ready'
+                  break
+              except (OSError, ValueError, KeyError, AssertionError):
+                  if attempt == 5:
+                      raise
+                  time.sleep(5)
+          print('Published workflow receipt verified:', url)
+          VERIFY
