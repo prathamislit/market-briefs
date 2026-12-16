@@ -1,5 +1,13 @@
 [
   {
+    "edition": "us",
+    "date": "2026-12-16",
+    "publication_timestamp": "2026-12-16T13:44:07.711276+00:00",
+    "retrieval_timestamp": "2026-12-16T13:44:07.711276+00:00",
+    "json": "us-2026-12-16.json",
+    "markdown": "us-2026-12-16.md"
+  },
+  {
     "edition": "india",
     "date": "2026-12-15",
     "publication_timestamp": "2026-12-14T20:36:37.371300+00:00",
