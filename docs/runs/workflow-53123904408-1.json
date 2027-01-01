@@ -1,0 +1,18 @@
+{
+  "run_id": "53123904408",
+  "attempt": "1",
+  "recorded_at": "2027-01-01T10:12:16.827597+00:00",
+  "event": "schedule",
+  "schedule": "15 8 * * *",
+  "commit": "fa123a1de7c92a65c75411cc33757fc360eb8a86",
+  "steps": {
+    "tests": "success",
+    "replay": "success",
+    "generate": "success",
+    "daily": "success"
+  },
+  "edition_collection_failed": "0",
+  "failed_steps": [],
+  "status": "ready",
+  "run_url": "https://github.com/prathamislit/market-briefs/actions/runs/53123904408"
+}
